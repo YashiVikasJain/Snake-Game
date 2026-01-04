@@ -1,5 +1,6 @@
-Snake Game (Java)
 <img width="443" height="389" alt="image" src="https://github.com/user-attachments/assets/43f7a887-47a2-4987-b0fd-3fa3e9b1a381" />
+
+Snake Game (Java)
 A classic **Snake Game** implemented in Java, packaged as a runnable JAR file. Control the snake, eat food, grow longer, and try to achieve the highest score without colliding with walls or yourself.
 
 ## Overview
